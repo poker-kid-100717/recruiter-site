@@ -26,8 +26,8 @@ import { PortfolioDocument, Project, formatDay, formatMonth, formatRange } from 
     <main id="main-content">
       <section class="hero shell" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="kicker">Full-Stack Software Engineer | C# / .NET | Angular / React | Azure / AWS</p>
-          <h1 id="hero-title">Joshua Davis builds and supports <span>enterprise applications.</span></h1>
+          <p class="kicker">AI &amp; Full-Stack Software Engineer | C# / .NET | AWS | Angular / React</p>
+          <h1 id="hero-title">Joshua Davis builds and supports <span>AI-enabled and enterprise applications.</span></h1>
           @if (doc(); as d) {
             <p class="hero-text">{{ d.profile.summary }}</p>
           } @else {
@@ -326,7 +326,7 @@ import { PortfolioDocument, Project, formatDay, formatMonth, formatRange } from 
     </section>
     </main>
     
-    <footer class="shell"><span>© 2026 Joshua Davis</span><span>Full-Stack Software Engineer · C# / .NET · Angular / React</span></footer>
+    <footer class="shell"><span>© 2026 Joshua Davis</span><span>AI &amp; Full-Stack Software Engineer · C# / .NET · AWS</span></footer>
     `
 })
 export class AppComponent implements OnInit {
