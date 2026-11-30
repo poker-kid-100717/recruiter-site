@@ -1,7 +1,7 @@
 {
-  "source": "Joshua_Davis_Resume.pdf (source of truth, 2026-09-28). Only deviation: the former employer's product name is replaced with 'a freight CRM'. The phone number is intentionally omitted from this public copy.",
+  "source": "Based on Joshua_Davis_Resume.pdf (2026-09-28), updated November 2026 with current Radiology Partners contract experience. Former employer product names are generalized; phone number omitted from public copy.",
   "name": "Joshua Davis",
-  "headline": "Full-Stack Software Engineer | C# / .NET | Angular / React | Azure / AWS",
+  "headline": "AI & Full-Stack Software Engineer | C# / .NET | AWS | Angular / React",
   "location": "Albuquerque, NM",
   "email": "joshuad100717@outlook.com",
   "links": {
@@ -9,18 +9,72 @@
     "github": "https://github.com/poker-kid-100717",
     "portfolio": "https://portfolio-joshdavis.app/"
   },
-  "summary": "Hands-on full-stack software engineer with 10+ years across software and technology, including 8+ years building and modernizing enterprise applications. Ships production systems across C#, ASP.NET Core, Angular/React, SQL Server, REST APIs, Azure/AWS, CI/CD, and distributed integrations. Strong in end-to-end delivery, modernization, performance tuning, production troubleshooting, and hands-on technical mentoring.",
+  "summary": "AI and full-stack software engineer with 10+ years across software and technology, including 8+ years building and modernizing enterprise applications. Currently supporting AI-enabled healthcare software at Radiology Partners, with a focus on .NET services, AWS cloud infrastructure, automated testing, and reliable delivery. Experienced in C#, ASP.NET Core, Angular/React, SQL Server, PostgreSQL, REST APIs, Azure/AWS, CI/CD, and distributed integrations.",
   "impact": [
     "3 enterprise apps in <5 months",
     "SQL gains: 15-25% Kenworth / ~20% Global Holdings",
     "Cloud + on-prem delivery"
   ],
   "skills": {
-    "Backend & Architecture": ["C#", ".NET 8/9/10", "ASP.NET Core", "EF Core", "REST APIs", "Clean Architecture", "SOLID", "DI", "distributed/event-driven systems"],
-    "Frontend & Data": ["Angular", "TypeScript", "React", "RxJS", "JavaScript", "SQL Server", "T-SQL", "stored procedures", "indexing", "query tuning"],
-    "Cloud & Delivery": ["Azure", "AWS", "Functions", "Service Bus", "Blob/S3", "Docker", "GitHub Actions", "Azure DevOps", "CI/CD", "Entra ID/SSO", "observability", "production support", "mentoring"]
+    "Backend & Architecture": [
+      "C#",
+      ".NET 8/9/10",
+      "ASP.NET Core",
+      "EF Core",
+      "REST APIs",
+      "Clean Architecture",
+      "SOLID",
+      "DI",
+      "distributed/event-driven systems"
+    ],
+    "Frontend & Data": [
+      "Angular",
+      "TypeScript",
+      "React",
+      "RxJS",
+      "JavaScript",
+      "SQL Server",
+      "T-SQL",
+      "stored procedures",
+      "indexing",
+      "query tuning"
+    ],
+    "Cloud & Delivery": [
+      "Azure",
+      "AWS",
+      "Functions",
+      "Service Bus",
+      "Blob/S3",
+      "Docker",
+      "GitHub Actions",
+      "Azure DevOps",
+      "CI/CD",
+      "Entra ID/SSO",
+      "observability",
+      "production support",
+      "mentoring"
+    ],
+    "AI & Cloud Engineering": [
+      "AI-enabled application integration",
+      "AWS Lambda",
+      "Terraform",
+      "PostgreSQL",
+      "Automated testing",
+      "CloudWatch"
+    ]
   },
   "experience": [
+    {
+      "company": "Radiology Partners (contract)",
+      "title": "Software Developer – AI",
+      "start": "2026-11",
+      "end": null,
+      "bullets": [
+        "Contribute to AI-enabled healthcare software through C#/.NET services and AWS-based integrations.",
+        "Improve service reliability and build quality through automated testing, code review, and CI/CD enhancements.",
+        "Support cloud infrastructure and operational readiness using Terraform, AWS, PostgreSQL, and diagnostic tooling."
+      ]
+    },
     {
       "company": "Value Truck",
       "title": "Application Development Manager / Lead Application Developer",

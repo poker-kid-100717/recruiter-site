@@ -1,7 +1,8 @@
 {
   "profile": {
-    "title": "Full-Stack Software Engineer",
+    "title": "AI & Full-Stack Software Engineer",
     "focus": [
+      "AI-enabled healthcare software",
       "Full-stack .NET delivery",
       "APIs and integrations",
       "Cloud and on-premises deployment",
@@ -23,7 +24,10 @@
       "GitHub Actions",
       "Azure DevOps",
       "PostgreSQL",
-      "Cloudflare Workers"
+      "Cloudflare Workers",
+      "Terraform",
+      "AWS Lambda",
+      "CloudWatch"
     ],
     "delivery": [
       "Azure",

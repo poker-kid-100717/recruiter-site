@@ -18,7 +18,7 @@ export const formatMonth = (value) => {
 };
 
 const role = (job) => `    <section class="role">
-      <div class="role-head"><h3>${escape(job.company)}</h3><span class="dates">${formatMonth(job.start)} - ${formatMonth(job.end)}</span></div>
+      <div class="role-head"><h3>${escape(job.company)}</h3><span class="dates">${formatMonth(job.start)} - ${job.end ? formatMonth(job.end) : 'Present'}</span></div>
       <div class="title">${escape(job.title)}</div>
       <ul>
 ${job.bullets.map((bullet) => `        <li>${escape(bullet)}</li>`).join("\n")}

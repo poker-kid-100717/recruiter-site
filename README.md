@@ -1,6 +1,6 @@
 # Joshua Davis — portfolio
 
-Source for **[portfolio-joshdavis.app](https://portfolio-joshdavis.app)**: my resume, selected projects, and recommendations, for hands-on full-stack software roles (C# / .NET, Angular / React, Azure / AWS).
+Source for **[portfolio-joshdavis.app](https://portfolio-joshdavis.app)**: my resume, selected projects, and recommendations, for hands-on AI and full-stack software roles (C# / .NET, Angular / React, Azure / AWS).
 
 - **What it is:** an Angular 22 site served from Cloudflare Workers Static Assets, a small Worker for the `/api/*` content endpoints and security headers, and an ASP.NET Core 10 API + Docker Compose setup for local full-stack development.
 - **Who it's for:** recruiters and hiring teams who want the resume, the public source, and what is actually running, in one place.
@@ -14,7 +14,7 @@ The site's content lives in **PostgreSQL** (Neon in production). The Angular app
 | Piece | Role |
 |---|---|
 | `db/migrations/*.sql` | Schema: profile, roles and bullets, skills, recommendations, projects (with status and verified date), supporting repos, architecture notes. Applied by `db/migrate.mjs` (advisory-locked, each file once). |
-| `content/resume.json` | The resume, the source of truth. Seeds the database and generates `frontend/public/resume.html` (`scripts/build-resume.mjs`). The only change from the PDF is that the former employer's product name is replaced with "a freight CRM"; no phone number on web pages. |
+| `content/resume.json` | The resume, the source of truth. Seeds the database and generates `frontend/public/resume.html` (`scripts/build-resume.mjs`). Updated November 2026 with the current Radiology Partners contract role; former employer product names are generalized, and no phone number appears on web pages. |
 | `content/recommendations.json` | Six featured LinkedIn recommendations: verbatim excerpts, author, relationship, date, and each author's current LinkedIn headline. |
 | `content/projects.json`, `content/site.json` | Project write-ups, supporting repos, profile lists, and architecture notes. |
 | `db/seed.mjs` | Loads the JSON into the database. Idempotent. Text is replaced on every run; a project's **status, demo URL, and verified date are owned by the database** after the first insert. |
@@ -109,7 +109,7 @@ A deploy never cancels another one mid-migration (`cancel-in-progress: false`).
 - [Logistics Portfolio Suite](https://github.com/poker-kid-100717/logistics-portfolio-suite) — clean-room .NET + Angular logistics apps on synthetic data; not employer code (implemented, not yet deployed)
 - [WorkLens](https://github.com/poker-kid-100717/WorkLens) — .NET + Angular job feed and application tracker, runs locally with Docker Compose (implemented)
 
-Professional work at Value Truck, Kenworth, Global Holdings and earlier employers is described on the site in the resume's words only; no employer source code, data, or screens are published.
+Professional work at Radiology Partners, Value Truck, Kenworth, Global Holdings and earlier employers is described on the site in the resume's words only; no employer source code, data, or screens are published.
 
 ## Known limits
 
