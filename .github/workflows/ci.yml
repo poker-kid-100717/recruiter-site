@@ -103,7 +103,7 @@ jobs:
           set -euo pipefail
           docker compose up -d --wait
           curl --fail --silent --show-error http://localhost:8080/health
-          curl --fail --silent --show-error http://localhost:8080/api/portfolio | grep -q '"headline":"Full-Stack Software Engineer'
+          curl --fail --silent --show-error http://localhost:8080/api/portfolio | grep -q '"headline":"AI Engineer'
           curl --fail --silent --show-error http://localhost:8080/ | grep -q '<app-root'
       - name: Compose logs
         if: failure()

@@ -26,12 +26,12 @@ import { PortfolioDocument, Project, formatDay, formatMonth, formatRange } from 
     <main id="main-content">
       <section class="hero shell" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="kicker">Full-Stack Software Engineer | C# / .NET | Angular / React | Azure / AWS</p>
-          <h1 id="hero-title">Joshua Davis builds and supports <span>enterprise applications.</span></h1>
+          <p class="kicker">AI Engineer | Generative AI | C# / .NET | AWS &amp; Azure | Angular / React</p>
+          <h1 id="hero-title">Joshua Davis builds <span>AI-powered cloud applications.</span></h1>
           @if (doc(); as d) {
             <p class="hero-text">{{ d.profile.summary }}</p>
           } @else {
-            <p class="hero-text">Hands-on full-stack software engineer: C# and ASP.NET Core APIs over SQL Server with Angular and React front ends, deployed to Azure, AWS, or on-premises.</p>
+            <p class="hero-text">AI engineer and full-stack .NET engineer: generative AI with Amazon Bedrock and OpenAI, event-driven C# services on AWS, and Angular and React applications on Azure and AWS.</p>
           }
           <div class="actions">
             <a class="primary" href="#work">Selected work</a>
@@ -326,7 +326,7 @@ import { PortfolioDocument, Project, formatDay, formatMonth, formatRange } from 
     </section>
     </main>
     
-    <footer class="shell"><span>© 2026 Joshua Davis</span><span>Full-Stack Software Engineer · C# / .NET · Angular / React</span></footer>
+    <footer class="shell"><span>© 2026 Joshua Davis</span><span>AI Engineer · C# / .NET · AWS &amp; Azure</span></footer>
     `
 })
 export class AppComponent implements OnInit {

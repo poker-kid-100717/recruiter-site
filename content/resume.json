@@ -1,7 +1,7 @@
 {
   "source": "Joshua_Davis_Resume.pdf (source of truth, 2026-09-28). Only deviation: the former employer's product name is replaced with 'a freight CRM'. The phone number is intentionally omitted from this public copy.",
   "name": "Joshua Davis",
-  "headline": "Full-Stack Software Engineer | C# / .NET | Angular / React | Azure / AWS",
+  "headline": "AI Engineer | C# / .NET | AWS & Azure | Generative AI (Amazon Bedrock, OpenAI) | Angular / React",
   "location": "Albuquerque, NM",
   "email": "joshuad100717@outlook.com",
   "links": {
@@ -9,18 +9,87 @@
     "github": "https://github.com/poker-kid-100717",
     "portfolio": "https://portfolio-joshdavis.app/"
   },
-  "summary": "Hands-on full-stack software engineer with 10+ years across software and technology, including 8+ years building and modernizing enterprise applications. Ships production systems across C#, ASP.NET Core, Angular/React, SQL Server, REST APIs, Azure/AWS, CI/CD, and distributed integrations. Strong in end-to-end delivery, modernization, performance tuning, production troubleshooting, and hands-on technical mentoring.",
+  "summary": "AI engineer and hands-on full-stack .NET engineer with 10+ years across software and technology, including 8+ years building and modernizing enterprise applications. At Radiology Partners I build and operate the event-driven AWS services (Lambda, SQS/SNS, Amazon Bedrock) behind AI-assisted radiology workflows. Ships production systems on AWS and Azure across C#, ASP.NET Core, Angular/React, PostgreSQL and SQL Server, REST APIs, Terraform and CI/CD, and builds generative AI features (Amazon Bedrock, OpenAI) that cite their sources and handle sensitive data safely.",
   "impact": [
+    "AI in production on AWS (Lambda, SQS/SNS, Bedrock)",
     "3 enterprise apps in <5 months",
-    "SQL gains: 15-25% Kenworth / ~20% Global Holdings",
-    "Cloud + on-prem delivery"
+    "SQL gains: 15-25% Kenworth / ~20% Global Holdings"
   ],
   "skills": {
-    "Backend & Architecture": ["C#", ".NET 8/9/10", "ASP.NET Core", "EF Core", "REST APIs", "Clean Architecture", "SOLID", "DI", "distributed/event-driven systems"],
-    "Frontend & Data": ["Angular", "TypeScript", "React", "RxJS", "JavaScript", "SQL Server", "T-SQL", "stored procedures", "indexing", "query tuning"],
-    "Cloud & Delivery": ["Azure", "AWS", "Functions", "Service Bus", "Blob/S3", "Docker", "GitHub Actions", "Azure DevOps", "CI/CD", "Entra ID/SSO", "observability", "production support", "mentoring"]
+    "AI & Generative AI": [
+      "Amazon Bedrock",
+      "OpenAI API",
+      "LLM integration",
+      "source-cited AI output",
+      "Model Context Protocol (MCP)",
+      "HL7/FHIR",
+      "PHI-safe data handling",
+      "Python"
+    ],
+    "AWS": [
+      "Lambda",
+      "SQS",
+      "SNS",
+      "Bedrock",
+      "IAM",
+      "S3",
+      "CloudWatch",
+      "Terraform"
+    ],
+    "Azure": [
+      "App Service",
+      "Functions",
+      "Service Bus",
+      "Blob Storage",
+      "Entra ID/SSO",
+      "Azure DevOps"
+    ],
+    "Backend & Architecture": [
+      "C#",
+      ".NET 8/9/10",
+      "ASP.NET Core",
+      "EF Core",
+      "REST APIs",
+      "event-driven systems",
+      "Clean Architecture",
+      "SOLID",
+      "DI"
+    ],
+    "Frontend & Data": [
+      "Angular",
+      "TypeScript",
+      "React",
+      "RxJS",
+      "PostgreSQL",
+      "SQL Server",
+      "T-SQL",
+      "indexing",
+      "query tuning"
+    ],
+    "Delivery": [
+      "Docker",
+      "GitHub Actions",
+      "CI/CD",
+      "infrastructure as code",
+      "observability",
+      "production support",
+      "mentoring"
+    ]
   },
   "experience": [
+    {
+      "company": "Radiology Partners",
+      "title": "AI Engineer",
+      "start": "2026-11",
+      "end": null,
+      "bullets": [
+        "Build and operate the cloud services behind Radiology Partners' AI-assisted radiology workflows: event-driven .NET (C#) services on AWS Lambda, SQS and SNS.",
+        "Design and ship .NET Lambda services that process radiology reports, HL7/FHIR messages and AI results reliably at scale.",
+        "Work on generative AI integrations with Amazon Bedrock, and on PostgreSQL data models, queries and EF Core data access tuned for large, high-volume tables.",
+        "Manage infrastructure as code with Terraform and maintain CI/CD pipelines in GitHub Actions; monitor and troubleshoot production with CloudWatch, with a focus on reliability, security and PHI-safe handling.",
+        "Work with radiologists, product and data teams to turn clinical needs into dependable, well-tested software."
+      ]
+    },
     {
       "company": "Value Truck",
       "title": "Application Development Manager / Lead Application Developer",

@@ -1,33 +1,37 @@
 {
   "profile": {
-    "title": "Full-Stack Software Engineer",
+    "title": "AI Engineer · Full-Stack .NET · AWS & Azure",
     "focus": [
-      "Full-stack .NET delivery",
-      "APIs and integrations",
-      "Cloud and on-premises deployment",
-      "Production support"
+      "Generative AI integrations (Amazon Bedrock, OpenAI)",
+      "Event-driven .NET on AWS Lambda, SQS/SNS",
+      "Full-stack .NET + Angular delivery",
+      "Azure and AWS cloud, Terraform, CI/CD"
     ],
     "stack": [
       "C#",
       ".NET / ASP.NET Core",
       "EF Core",
+      "AWS Lambda",
+      "SQS / SNS",
+      "Amazon Bedrock",
+      "Azure",
+      "Entra ID",
+      "Terraform",
+      "PostgreSQL",
       "SQL Server",
       "Angular",
       "TypeScript",
       "React",
-      "RxJS",
-      "Azure",
-      "AWS",
-      "Entra ID",
+      "Python",
+      "OpenAI",
       "Docker",
       "GitHub Actions",
-      "Azure DevOps",
-      "PostgreSQL",
       "Cloudflare Workers"
     ],
     "delivery": [
+      "AWS",
       "Azure",
-      "On-premises",
+      "Terraform",
       "Containers",
       "CI/CD"
     ]
