@@ -1,103 +1,110 @@
 {
   "projects": [
     {
-      "slug": "northstar-fixiq",
-      "title": "Northstar Software Studio · FixIQ",
-      "eyebrow": "Independent product · Software rescue MVP",
-      "status": "Implemented",
-      "summary": "A commercial software-rescue storefront for small businesses, combining fixed-price technical fixes with FixIQ: an interactive, privacy-conscious triage flow for broken integrations, automations, data workflows and applications.",
+      "slug": "doculens-ai",
+      "title": "DocuLens AI",
+      "eyebrow": "Independent product · AI document comparison",
+      "status": "Verified live",
+      "verifiedOn": "2026-12-08",
+      "summary": "AI document comparison and source-cited review, plus Excel and Outlook add-ins. Users import documents, ask grounded questions and compare up to five saved sources; every AI finding points back to a verbatim quote that the server checks before export.",
       "outcomes": [
-        "Built an Angular 20 client-side triage flow with impact prioritization, category-specific troubleshooting checklists and transparent scope suggestions; no unverified AI diagnosis claims.",
-        "Developed an ASP.NET Core 10, EF Core and PostgreSQL backend foundation for service catalog, intake and orders, with Stripe integration code requiring production configuration.",
-        "Automated frontend build and deployment to Cloudflare Pages with GitHub Actions, plus .NET and PostgreSQL CI validation."
+        "Angular front end on Cloudflare Pages and an ASP.NET Core (.NET 10) API on Render, with Auth0 sign-in and a per-account PostgreSQL text library on Neon.",
+        "OpenAI extraction, Q&A, multi-document comparison and vision OCR, with server-side citation checks, rate and concurrency limits, and a deployment-wide cap on paid inference.",
+        "Stripe subscriptions in TEST mode with signed webhooks and event deduplication; Playwright live-acceptance runs drive the deployed site end to end."
       ],
       "tech": [
         "C#",
         "ASP.NET Core 10",
-        "Angular 20",
-        "TypeScript",
-        "EF Core",
-        "PostgreSQL",
-        "Stripe",
-        "Cloudflare Pages",
-        "GitHub Actions"
-      ],
-      "note": "FixIQ currently runs rules-based triage in the browser. The production API, secure uploads, AI-assisted diagnostics, monitoring and end-to-end customer checkout are not yet live.",
-      "repository": "https://github.com/poker-kid-100717/northstar-software-studio",
-      "demo": null,
-      "professional": false
-    },
-    {
-      "slug": "tcg-signal",
-      "title": "TCG Signal",
-      "eyebrow": "Public full-stack project",
-      "status": "Deployed",
-      "summary": "Price and set guide for Pokémon card collectors. React front end served from Cloudflare; an ASP.NET Core API and a separate inventory service run in Cloudflare Containers over PostgreSQL.",
-      "outcomes": [
-        "Scheduled jobs record daily prices into PostgreSQL, which power price history and market movers.",
-        "The set advisor falls back to a rule-based summary when the AI provider is unavailable.",
-        "One Cloudflare Worker serves the static front end and routes /api to the containers; Neon PostgreSQL for data."
-      ],
-      "tech": [
-        "React",
-        "TypeScript",
-        "ASP.NET Core",
-        "PostgreSQL",
-        "Cloudflare Workers",
-        "Cloudflare Containers"
-      ],
-      "note": null,
-      "repository": "https://github.com/poker-kid-100717/tcg",
-      "demo": null,
-      "professional": false
-    },
-    {
-      "slug": "logistics-portfolio-suite",
-      "title": "Logistics Portfolio Suite",
-      "eyebrow": "Public clean-room project",
-      "status": "Implemented",
-      "summary": "Clean-room reconstruction of freight CRM, LTL planning, and yard workflows on synthetic data, with a signed, idempotent event hand-off from Yard Ops to the LTL planner.",
-      "outcomes": [
-        "Three ASP.NET Core APIs with Angular front ends, one per product.",
-        "Yard Ops writes events to an outbox and delivers them HMAC-signed; the LTL planner ignores an event it has already processed.",
-        "Runs locally with Docker Compose on synthetic data."
-      ],
-      "tech": [
-        "ASP.NET Core",
         "Angular",
         "TypeScript",
-        "Docker",
+        "PostgreSQL",
+        "OpenAI",
+        "Auth0",
+        "Stripe",
+        "Office.js",
         "GitHub Actions"
       ],
-      "note": "Built from general domain knowledge on synthetic data. It is not employer code and contains no employer data, schemas, or screens.",
-      "repository": "https://github.com/poker-kid-100717/logistics-portfolio-suite",
-      "demo": null,
+      "note": "Synthetic-data beta: use invented documents only. Stripe runs in TEST mode. Private repository (product code). A walkthrough of the source is available on request.",
+      "repository": null,
+      "demo": "https://doculens-ai.pages.dev",
       "professional": false
     },
     {
-      "slug": "worklens",
-      "title": "WorkLens",
-      "eyebrow": "Public full-stack project",
-      "status": "Implemented",
-      "summary": "Self-hosted job feed and application tracker: ASP.NET Core API over SQL Server with an Angular front end, run locally with Docker Compose.",
+      "slug": "cardhaven",
+      "title": "CardHaven",
+      "eyebrow": "Independent product · Marketplace",
+      "status": "Verified live",
+      "verifiedOn": "2026-12-08",
+      "summary": "A low-fee Pokémon card marketplace: sellers list single cards or bundles from $1 and keep 90% of each sale, and buyers browse a catalog of more than 21,000 cards.",
       "outcomes": [
-        "Clean Architecture backend with Core, Infrastructure, and API projects; EF Core migrations applied against a real SQL Server in CI.",
-        "Job feed from RemoteOK, Remotive, the Greenhouse Job Board API, and Dice’s Job Search MCP server, refreshed by a background service.",
-        "Application pipeline, follow-up reminders, analytics, a browser extension, Outlook sync through Microsoft Graph, and OpenAI-assisted resume matching."
+        "ASP.NET Core (.NET 10) modular monolith with EF Core over PostgreSQL, and an Angular 22 web app.",
+        "Idempotent card-catalog import from the open TCGdex database, resumable in the background after startup.",
+        "Stripe Checkout and Connect for seller payouts (test mode), and seller photos in S3-compatible Cloudflare R2 storage."
       ],
       "tech": [
+        "C#",
         "ASP.NET Core 10",
+        "EF Core",
+        "PostgreSQL",
         "Angular 22",
-        "SQL Server",
-        "EF Core 10",
-        "Docker",
-        "GitHub Actions",
-        "Vitest",
-        "Microsoft Graph",
-        "OpenAI"
+        "TypeScript",
+        "Stripe Connect",
+        "Cloudflare R2",
+        "Docker"
       ],
-      "note": null,
-      "repository": "https://github.com/poker-kid-100717/WorkLens",
+      "note": "Hosted on free tiers: the first request after the API has been idle can take up to a minute. Private repository (product code). A walkthrough of the source is available on request.",
+      "repository": null,
+      "demo": "https://cardhaven-eal.pages.dev/browse",
+      "professional": false
+    },
+    {
+      "slug": "excel-changeguard",
+      "title": "Excel ChangeGuard",
+      "eyebrow": "Independent product · Excel add-in",
+      "status": "Verified live",
+      "verifiedOn": "2026-12-08",
+      "summary": "Reviews a carrier's new rate sheet, accessorial schedule or parts price list against last month's version before anyone approves it, matching by lane, charge or part number and flagging the changes that break policy.",
+      "outcomes": [
+        "TypeScript and React app that runs in the browser and inside Excel through Office.js, with Microsoft (Entra ID) sign-in to save work.",
+        "Workbooks parsed in a web worker (macros never run); explicit column mapping, deterministic price-increase, currency and unit rules, and HTML/JSON evidence exports.",
+        "One-click demo with synthetic carrier rate sheets; unit, upload-service and Playwright tests in CI."
+      ],
+      "tech": [
+        "TypeScript",
+        "React",
+        "Office.js",
+        "Entra ID",
+        "Node.js",
+        "Fastify",
+        "Playwright",
+        "Docker"
+      ],
+      "note": "Open the live app to load the synthetic rate-sheet demo. The first load after idle can take up to a minute. Private repository (product code). A walkthrough of the source is available on request.",
+      "repository": null,
+      "demo": "https://changeguard-jdavis.onrender.com/app?demo=rates",
+      "professional": false
+    },
+    {
+      "slug": "marketplace-publisher",
+      "title": "Software Marketplace Publisher",
+      "eyebrow": "Agentic AI tooling · MCP server",
+      "status": "Implemented",
+      "summary": "A Model Context Protocol (MCP) server that lets an AI assistant publish a software listing to a marketplace: it fills the multi-step listing form in a real browser, waits for the owner's explicit approval, submits, and reconciles the result.",
+      "outcomes": [
+        "Python MCP server over stdio for VS Code and other MCP clients, also exposed remotely through a Cloudflare Tunnel.",
+        "Playwright drives the signed-in browser; a duplicate-listing check and an approval gate prevent unattended or double submissions.",
+        "Tracks listing views, inquiries, offers and approval status per product; the full flow is tested in Chrome against a local fixture."
+      ],
+      "tech": [
+        "Python",
+        "MCP",
+        "Playwright",
+        "Cloudflare Tunnel",
+        "pytest",
+        "ruff"
+      ],
+      "note": "Runs on the owner's machine, so there is no public demo. Private repository (product code). A walkthrough of the source is available on request.",
+      "repository": null,
       "demo": null,
       "professional": false
     },
@@ -125,6 +132,61 @@
     }
   ],
   "publicRepos": [
+    {
+      "name": "AWS S3 Storage API",
+      "description": "Layered S3 bucket/object API — the pattern behind the large-file ingestion pipeline I built at Global Holdings",
+      "tech": "C# · .NET · AWS S3 · AWS SDK · REST API",
+      "href": "https://github.com/poker-kid-100717/DotnetCoreS3APIBucketUtility",
+      "architecture": {
+        "layers": [
+          {
+            "name": "API",
+            "note": "Controllers, request/response wiring"
+          },
+          {
+            "name": "Core",
+            "note": "IBucketRepository / IFilesRepository interfaces, own DTOs"
+          },
+          {
+            "name": "Infrastructure",
+            "note": "AWS SDK-backed implementation, mapped to Core DTOs"
+          }
+        ],
+        "decisions": [
+          {
+            "choice": "Own response DTOs (CreateBucketResponse, etc.) instead of returning AWS SDK types up through the API",
+            "instead": "passing PutBucketResponse and other SDK response objects straight through to callers",
+            "why": "The AWS SDK’s response shapes change across major versions and carry AWS-specific metadata callers don’t need. Mapping at the Infrastructure boundary means an SDK upgrade is a one-file change, not an API contract break."
+          },
+          {
+            "choice": "Interface-driven IBucketRepository / IFilesRepository over the AWS SDK",
+            "instead": "calling IAmazonS3 directly from the controllers",
+            "why": "This is the case where the abstraction actually pays for itself: the object-storage backend legitimately varies — S3 here, a different cloud provider’s storage on the Global Holdings project — and the interface is what let me carry the same Core-layer contract across both without touching callers. If I only ever expected one provider for the life of a project, I’d skip this layer and call the SDK directly from a thin service."
+          }
+        ]
+      }
+    },
+    {
+      "name": "WorkLens",
+      "description": "Self-hosted job feed and application tracker with OpenAI-assisted resume matching and Outlook sync through Microsoft Graph",
+      "tech": "ASP.NET Core 10 · Angular 22 · SQL Server · EF Core · Docker",
+      "href": "https://github.com/poker-kid-100717/WorkLens",
+      "architecture": null
+    },
+    {
+      "name": "Logistics Portfolio Suite",
+      "description": "Clean-room freight CRM, LTL planning and yard apps on synthetic data, with a signed, idempotent outbox hand-off between services",
+      "tech": "ASP.NET Core · Angular · Docker · GitHub Actions",
+      "href": "https://github.com/poker-kid-100717/logistics-portfolio-suite",
+      "architecture": null
+    },
+    {
+      "name": "TCG Signal",
+      "description": "Pokémon card price guide: React front end, ASP.NET Core API and inventory service over PostgreSQL, with an AI set advisor that falls back to rules",
+      "tech": "React · TypeScript · ASP.NET Core · PostgreSQL",
+      "href": "https://github.com/poker-kid-100717/tcg",
+      "architecture": null
+    },
     {
       "name": "Allocation Proration",
       "description": "Pro-rates a limited investment allocation across investors by historical average, redistributing whatever capped investors can’t take",
@@ -198,40 +260,6 @@
             "choice": "Five MediatR pipeline behaviours (validation, logging, performance, authorization, exception handling) ahead of every handler",
             "instead": "handling each concern inline, per handler",
             "why": "A new contributor adding an endpoint gets validation, logging, and auth enforcement for free, structurally, instead of relying on them remembering to add it. The cost is indirection — tracing a request means reading the pipeline, not just the handler, which is a real tradeoff on a small team."
-          }
-        ]
-      }
-    },
-    {
-      "name": "S3 Storage",
-      "description": "Layered S3 bucket/object API — the pattern behind the large-file ingestion pipeline I built at Global Holdings",
-      "tech": ".NET · AWS S3 · API",
-      "href": "https://github.com/poker-kid-100717/DotnetCoreS3APIBucketUtility",
-      "architecture": {
-        "layers": [
-          {
-            "name": "API",
-            "note": "Controllers, request/response wiring"
-          },
-          {
-            "name": "Core",
-            "note": "IBucketRepository / IFilesRepository interfaces, own DTOs"
-          },
-          {
-            "name": "Infrastructure",
-            "note": "AWS SDK-backed implementation, mapped to Core DTOs"
-          }
-        ],
-        "decisions": [
-          {
-            "choice": "Own response DTOs (CreateBucketResponse, etc.) instead of returning AWS SDK types up through the API",
-            "instead": "passing PutBucketResponse and other SDK response objects straight through to callers",
-            "why": "The AWS SDK’s response shapes change across major versions and carry AWS-specific metadata callers don’t need. Mapping at the Infrastructure boundary means an SDK upgrade is a one-file change, not an API contract break."
-          },
-          {
-            "choice": "Interface-driven IBucketRepository / IFilesRepository over the AWS SDK",
-            "instead": "calling IAmazonS3 directly from the controllers",
-            "why": "This is the case where the abstraction actually pays for itself: the object-storage backend legitimately varies — S3 here, a different cloud provider’s storage on the Global Holdings project — and the interface is what let me carry the same Core-layer contract across both without touching callers. If I only ever expected one provider for the life of a project, I’d skip this layer and call the SDK directly from a thin service."
           }
         ]
       }

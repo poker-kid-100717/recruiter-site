@@ -17,7 +17,7 @@
       "React",
       "RxJS",
       "Azure",
-      "AWS",
+      "AWS (S3, SDK for .NET)",
       "Entra ID",
       "Docker",
       "GitHub Actions",
@@ -27,6 +27,7 @@
     ],
     "delivery": [
       "Azure",
+      "AWS",
       "On-premises",
       "Containers",
       "CI/CD"
